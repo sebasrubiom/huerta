@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HuertoHogar - Del Campo a tu Hogar</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <img src="/img/logotipo-mercado-agricultores-diseno-plano_23-2149332945.avif" alt="Logo HuertoHogar" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Productos</a></li>
+                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Descubre la frescura del campo con HuertoHogar [cite: 308]</h1>
+                <p>Conéctate con la naturaleza y lleva lo mejor del campo a tu mesa. [cite: 309]</p>
+                <a href="#" class="btn">Ver Productos</a>
+            </div>
+        </section>
+
+        <section class="products container">
+            <h2>Nuestros Productos Frescos</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="/img/436-4362571_imagen-de-manzana-fuji.jpg" alt="Manzanas Fuji">
+                    <h3>Manzanas Fuji [cite: 223]</h3>
+                    <p class="price">$1,200 CLP por kilo [cite: 264]</p>
+                    <button class="btn-add-cart">Agregar al Carrito</button>
+                </article>
+                <article class="product-card">
+                    <img src="/img/pngtree-a-organic-carrot-on-white-isolated-background-png-image_20898051.png" alt="Zanahorias Orgánicas">
+                    <h3>Zanahorias Orgánicas [cite: 226]</h3>
+                    <p class="price">$900 CLP por kilo [cite: 283]</p>
+                    <button class="btn-add-cart">Agregar al Carrito</button>
+                </article>
+                <article class="product-card">
+                    <img src="/img/Miel_Quillay_600grs_1080x.webp" alt="Miel Orgánica">
+                    <h3>Miel Orgánica [cite: 230]</h3>
+                    <p class="price">$5,000 CLP por frasco [cite: 303]</p>
+                    <button class="btn-add-cart">Agregar al Carrito</button>
+                </article>
+            </div>
+        </section>
+        
+        <section class="contact container">
+             <h2>Contáctanos</h2>
+             <form id="contact-form" novalidate>
+                 <div class="form-group">
+                     <label for="name">Nombre:</label>
+                     <input type="text" id="name" name="name" required autocomplete="name">
+                     <p class="error-message" aria-live="polite"></p>
+                 </div>
+                 <div class="form-group">
+                     <label for="email">Correo Electrónico:</label>
+                     <input type="email" id="email" name="email" required autocomplete="email">
+                     <p class="error-message" aria-live="polite"></p>
+                 </div>
+                 <div class="form-group">
+                     <label for="message">Mensaje:</label>
+                     <textarea id="message" name="message" rows="4" required></textarea>
+                     <p class="error-message" aria-live="polite"></p>
+                 </div>
+                 <button type="submit" class="btn">Enviar Mensaje</button>
+             </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 HuertoHogar. Todos los derechos reservados.</p>
+            <p>Conectando familias chilenas con el campo. [cite: 112]</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
